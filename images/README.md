@@ -70,6 +70,9 @@ resized to max 1600px wide, compressed as JPEG quality 80, kebab-case filenames.
 - [x] rhea-stone-cronus-pelike-met.jpg (characters/cronus.html; Metropolitan Museum, CC0)
 - [x] evelyn-de-morgan-night-and-sleep-1878.jpg (characters/nyx.html)
 - [x] bouguereau-la-nuit-1883.jpg (characters/nyx.html)
+- [x] giulio-romano-fall-of-the-giants-palazzo-te.jpg (stories/three-kingdoms.html)
+- [x] caravaggio-jupiter-neptune-pluto-casino-ludovisi.jpg (stories/three-kingdoms.html)
+- [x] zeus-typhon-chalcidian-hydria-munich.jpg (stories/three-kingdoms.html)
 
 ## Still wanted
 
