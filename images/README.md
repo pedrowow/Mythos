@@ -57,6 +57,12 @@ resized to max 1600px wide, compressed as JPEG quality 80, kebab-case filenames.
 - [x] canova-psyche-revived-by-cupids-kiss-louvre.jpg (characters/eros.html; photo CC0)
 - [x] sleeping-eros-bronze-metropolitan-museum.jpg (characters/eros.html; Met open access, CC0)
 
+- [x] francesco-salviati-three-fates-1550-pitti.jpg (characters/fates.html)
+- [x] triumph-of-death-three-fates-tapestry-va.jpg (characters/fates.html; photo CC0)
+- [x] muses-sarcophagus-louvre-2nd-century.jpg (characters/muses.html)
+- [x] gustave-moreau-hesiod-and-the-muse-1870.jpg (characters/muses.html)
+- [x] muse-on-helicon-lekythos-achilles-painter-munich.jpg (characters/muses.html; photo public domain)
+
 ## Still wanted
 
 Nothing. Every image referenced on the site is present as of 2026-07-15.
