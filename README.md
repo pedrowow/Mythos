@@ -1,45 +1,65 @@
-# Mythos — A Greek Mythology Atlas
+# Mythos: A Greek Mythology Atlas
 
-A personal reading site for Greek mythology: narrative-driven stories, connected characters, readable on any device.
+A personal reading site for Greek mythology, built around the gods as archetypes. Each major deity has a dossier (essence, myths, epithets, Jungian reading, modern life, correspondences for practice, relations); the stories serve the dossiers, and everything is cross-linked.
 
-Code created by Claude.
+Static HTML, CSS and vanilla JavaScript, served by GitHub Pages as-is. No build step, no frameworks, no npm. Project brief and content standards: see `CLAUDE.md`.
 
 ## Structure
 
 ```
-index.html          — home page with story grid
-characters.html     — full character index
-css/style.css       — all styles
-js/progress.js      — reading progress bar
-stories/
-  chaos.html        — Chaos and the First Void
-  titans.html       — The Age of the Titans
-  titanomachy.html  — The Titanomachy
-characters/
-  chaos.html
-  gaia.html
-  uranus.html
-  cronus.html
-  rhea.html
-  zeus.html
-  prometheus.html
-  nyx.html
+index.html            home: story cycles and character strip
+characters.html       all characters, grouped by generation
+archetypes.html       the gods grouped by psychological pattern
+timeline.html         scrollable timeline of the myth cycles
+search.html           client-side search (reads search-index.json)
+search-index.json     generated search index (commit it with page changes)
+
+css/style.css         the one shared stylesheet (parchment default, dark theme)
+js/theme.js           light/dark toggle, persisted in localStorage
+js/progress.js        reading progress bar on story pages
+js/search.js          search logic for search.html
+tools/build-search-index.py   regenerates search-index.json (dev aid)
+
+characters/           26 pages: 23 full dossiers, plus short pages for
+                      Chaos, Rhea and Uranus
+stories/              19 story pages in two cycles:
+                      Creation Cycle I to VI (chaos, titans, titanomachy,
+                      three-kingdoms, prometheus-mankind, five-ages)
+                      Olympian Age (birth-of-aphrodite, birth-of-athena,
+                      apollo-python, contest-for-athens, persephone-descent,
+                      dionysus-arrival, and loves-of-zeus with its six
+                      linked pieces, zeus-*.html)
+images/               self-hosted artwork; see images/README.md
 ```
 
-## Adding new stories
+## Adding or changing pages
 
-Each story follows the same template as the existing ones:
-- Breadcrumb navigation at the top
-- Hero title + subtitle
-- Wikipedia Commons image (free to use)
-- Story body with `.char-link` for character links and `.story-link` for related stories
-- Sidebar with characters and next/previous navigation
+- Copy the nearest existing page as a template. Every page needs the theme script in `<head>`, the theme-toggle button in the nav, and `js/theme.js`; story pages also need the reading-progress div and `js/progress.js`.
+- Link the first mention of any deity with a page using `.char-link`, and related stories with `.story-link`.
+- Add new stories to `index.html`, to the timeline, and to the "Appears in" list of each dossier that features in them. Add new characters to `characters.html`, and to `archetypes.html` if they have an Archetype section.
+- Then regenerate the search index:
 
-Add the new story card to `index.html` in the appropriate section, and add character entries to `characters.html` and `characters/` as needed.
+```
+python3 tools/build-search-index.py
+```
 
-## Image sourcing
+## Viewing locally
 
-All images used are from Wikimedia Commons (public domain). For new stories, search:
-- https://commons.wikimedia.org
-- Filter by "public domain" or pre-1928 works
-- Classical paintings, Greek vase paintings, and 19th-century academic art work well
+Search fetches its index, so it needs a server rather than opening files directly:
+
+```
+python3 -m http.server 8000
+```
+
+Then open http://localhost:8000.
+
+## Images
+
+Never hotlink. For each image:
+
+1. Find public-domain artwork on Wikimedia Commons (pre-1928 works, or explicit PD/CC licences; credit CC photographers).
+2. Download, resize to max 1600px, compress as JPEG quality ~80, and save to `images/` with a descriptive kebab-case filename.
+3. Reference it with a relative path, caption it (artist, title, date, collection) and log it in `images/README.md`.
+4. Check it loads before committing.
+
+Code and content drafted with Claude.
