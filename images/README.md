@@ -44,6 +44,10 @@ resized to max 1600px wide, compressed as JPEG quality 80, kebab-case filenames.
 - [x] agostino-carracci-pluto-1592-modena.jpg (characters/hades.html; photo Sailko, CC BY-SA 4.0, credited in caption)
 - [x] pluto-serapis-persephone-isis-cerberus-heraklion.jpg (characters/hades.html; photo Jebulon, CC0)
 
+- [x] rembrandt-rape-of-proserpina-1631-berlin.jpg (stories/persephone-descent.html)
+- [x] bernini-rape-of-proserpina-borghese.jpg (stories/persephone-descent.html; photo Alvesgaspar, CC BY-SA 4.0, credited in caption)
+- [x] evelyn-de-morgan-demeter-mourning-persephone-1906.jpg (stories/persephone-descent.html)
+
 ## Still wanted
 
 Nothing. Every image referenced on the site is present as of 2026-07-15.
