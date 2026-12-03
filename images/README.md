@@ -35,6 +35,11 @@ resized to max 1600px wide, compressed as JPEG quality 80, kebab-case filenames.
 - [x] hecate-pergamon-altar-gigantomachy.jpg (characters/hecate.html; photo by Ealdgyth, CC BY-SA 3.0, credited in caption)
 - [x] hecate-chiaramonti-vatican.jpg (characters/hecate.html)
 
+- [x] dante-gabriel-rossetti-proserpine-1874.jpg (characters/persephone.html)
+- [x] frederic-leighton-return-of-persephone-1891.jpg (characters/persephone.html)
+- [x] persephone-hades-kylix-codrus-painter-british-museum.jpg (characters/persephone.html; photo Marie-Lan Nguyen, CC BY 2.5, credited in caption)
+- [x] persephone-hades-pinax-locri-reggio-calabria.jpg (characters/persephone.html; photo Fabien Bièvre-Perrin, CC BY-SA 4.0, credited in caption)
+
 ## Still wanted
 
 Nothing. Every image referenced on the site is present as of 2026-07-15.
