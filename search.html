@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Search — Mythos</title>
+    <script>(function(){var t=localStorage.getItem('mythos-theme');if(t==='dark')document.documentElement.setAttribute('data-theme','dark');})();</script>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<header>
+  <a href="index.html" class="site-title">Mythos</a>
+  <nav>
+    <a href="characters.html">Characters</a>
+    <a href="timeline.html">Timeline</a>
+    <a href="index.html#stories">Stories</a>
+      <button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme">☾</button>
+  </nav>
+</header>
+
+<div style="max-width:820px; margin:0 auto; padding:3rem 2rem;">
+
+  <p class="story-breadcrumb"><a href="index.html">Mythos</a> &nbsp;/&nbsp; Search</p>
+
+  <div class="section-header" style="margin-bottom:2rem;">
+    <span class="section-label">Index</span>
+    <span class="section-title">Search the Atlas</span>
+  </div>
+
+  <form id="search-form" role="search" onsubmit="return false;">
+    <label for="q" class="sidebar-label" style="display:block; margin-bottom:0.6rem;">Gods, stories, symbols, places</label>
+    <input id="q" name="q" type="search" class="search-box" autocomplete="off" placeholder="e.g. pomegranate, crossroads, Delphi" autofocus />
+  </form>
+  <p id="search-status" class="search-status" aria-live="polite">Loading the index…</p>
+  <ol id="search-results" class="search-results"></ol>
+
+</div>
+
+<footer>
+  <p>Mythos — a personal mythology atlas</p>
+</footer>
+
+<script src="js/search.js"></script>
+<script src="js/theme.js" defer></script>
+</body>
+</html>

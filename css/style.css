@@ -1003,3 +1003,71 @@ footer p {
   border-bottom: 1px solid transparent;
 }
 .browse-links a:hover { border-bottom-color: var(--gold); }
+
+/* Search page */
+.search-box {
+  width: 100%;
+  font-family: 'Spectral', Georgia, serif;
+  font-size: 1.15rem;
+  padding: 0.8rem 1rem;
+  background: var(--bg-surface);
+  color: var(--text);
+  border: 1px solid var(--border-hover);
+  border-radius: var(--radius);
+  outline: none;
+}
+.search-box:focus { border-color: var(--gold); }
+.search-status {
+  font-size: 0.85rem;
+  color: var(--text-dim);
+  font-style: italic;
+  margin: 0.75rem 0 1.5rem;
+}
+.search-results { list-style: none; padding: 0; margin: 0; }
+.search-result { border-bottom: 1px solid var(--border); }
+.search-result a {
+  display: block;
+  padding: 1rem 0.25rem;
+  text-decoration: none;
+  color: var(--text);
+}
+.search-result a:hover .search-title { color: var(--gold); }
+.search-kind {
+  font-size: 0.7rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--gold-dim);
+  margin-right: 0.6rem;
+}
+.search-title {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 1.35rem;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+.search-subtitle {
+  display: block;
+  font-size: 0.88rem;
+  color: var(--text-muted);
+  font-style: italic;
+  margin-top: 0.1rem;
+}
+.search-snippet {
+  display: block;
+  font-size: 0.92rem;
+  color: var(--text-muted);
+  line-height: 1.6;
+  margin-top: 0.4rem;
+}
+.search-sections {
+  display: block;
+  font-size: 0.8rem;
+  color: var(--text-dim);
+  margin-top: 0.35rem;
+}
+.search-results mark {
+  background: rgba(201, 168, 76, 0.28);
+  color: inherit;
+  padding: 0 0.1em;
+  border-radius: 2px;
+}
