@@ -31,6 +31,10 @@ resized to max 1600px wide, compressed as JPEG quality 80, kebab-case filenames.
 - [x] hephaisteion-temple-athens.jpg (characters/hephaestus.html)
 - [x] dionysus-ship-kylix-exekias-munich.jpg (characters/dionysus.html)
 
+- [x] william-blake-hecate-night-of-enitharmons-joy-1795.jpg (characters/hecate.html)
+- [x] hecate-pergamon-altar-gigantomachy.jpg (characters/hecate.html; photo by Ealdgyth, CC BY-SA 3.0, credited in caption)
+- [x] hecate-chiaramonti-vatican.jpg (characters/hecate.html)
+
 ## Still wanted
 
 Nothing. Every image referenced on the site is present as of 2026-07-15.
