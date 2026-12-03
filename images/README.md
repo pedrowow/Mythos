@@ -77,6 +77,8 @@ resized to max 1600px wide, compressed as JPEG quality 80, kebab-case filenames.
 - [x] heinrich-fuger-prometheus-brings-fire.jpg (stories/prometheus-mankind.html)
 - [x] waterhouse-pandora-1896.jpg (stories/prometheus-mankind.html)
 - [x] rubens-deucalion-and-pyrrha-1636.jpg (stories/prometheus-mankind.html)
+- [x] cranach-golden-age-1530-oslo.jpg (stories/five-ages.html)
+- [x] cranach-close-of-the-silver-age-london.jpg (stories/five-ages.html)
 
 ## Still wanted
 
