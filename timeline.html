@@ -15,7 +15,7 @@
     }
     .tl-wrap:active { cursor: grabbing; }
     .tl-canvas {
-      min-width: 1400px;
+      min-width: 2440px;
       padding: 2rem 4rem 3rem;
       position: relative;
     }
@@ -250,7 +250,7 @@
     <span class="section-title">From Chaos to the Olympian Age</span>
   </div>
   <p style="font-size:1rem; color:var(--text-muted); max-width:600px; margin-bottom:2rem; line-height:1.7;">
-    Greek mythological time does not map onto history — it is a symbolic sequence. The eras below show the major transitions: from primordial emptiness, through the Titan dynasty, into the Olympian order, and finally the age of heroes. Scroll horizontally to explore. Hover any event for detail.
+    Greek mythological time does not map onto history: it is a symbolic sequence. The eras below show the major transitions: from primordial emptiness, through the Titan dynasty, into the Olympian order, and finally the age of heroes. Scroll horizontally to explore. Hover any event for detail.
   </p>
 
   <div class="tl-legend">
@@ -269,10 +269,10 @@
 
     <!-- ERA COLOUR BANDS -->
     <div class="era-band" style="margin-left:140px;">
-      <div class="era-seg" style="width:15%; background:rgba(74,154,122,0.06); color:#4a9a7a;">Primordial Age</div>
-      <div class="era-seg" style="width:22%; background:rgba(176,64,64,0.06); color:#b04040;">Age of the Titans</div>
-      <div class="era-seg" style="width:20%; background:rgba(180,100,100,0.08); color:#b06060;">Titanomachy</div>
-      <div class="era-seg" style="width:43%; background:rgba(201,168,76,0.05); color:#c9a84c;">Olympian Age</div>
+      <div class="era-seg" style="width:8%; background:rgba(74,154,122,0.06); color:#4a9a7a;">Primordial Age</div>
+      <div class="era-seg" style="width:13%; background:rgba(176,64,64,0.06); color:#b04040;">Age of the Titans</div>
+      <div class="era-seg" style="width:12%; background:rgba(180,100,100,0.08); color:#b06060;">Titanomachy</div>
+      <div class="era-seg" style="width:67%; background:rgba(201,168,76,0.05); color:#c9a84c;">Olympian Age</div>
     </div>
 
     <!-- SPINE -->
@@ -314,6 +314,11 @@
         <div class="track-body" id="t-olympians"></div>
       </div>
 
+      <div class="tl-track">
+        <div class="track-label">Loves of Zeus</div>
+        <div class="track-body" id="t-loves"></div>
+      </div>
+
       <!-- TRACK: MANKIND -->
       <div class="tl-track" style="min-height:60px;">
         <div class="track-label">Mankind</div>
@@ -334,7 +339,7 @@
 
 <div style="max-width:1200px; margin:0 auto; padding:1rem 2rem 0;">
   <p style="font-size:0.8rem; color:var(--text-dim); font-family:'Cormorant Garamond',serif; font-style:italic;">
-    Mythological time is not linear — these eras are symbolic sequences, not calendar dates. The horizontal axis represents narrative order, not years.
+    Mythological time is not linear: these eras are symbolic sequences, not calendar dates. The horizontal axis represents narrative order, not years.
   </p>
 </div>
 
@@ -343,49 +348,74 @@
 </footer>
 
 <script>
-const TOTAL_W = 1160; // px width of track-body area
+const TOTAL_W = 2200; // px width of track-body area
 
-// Positions as % of total width
+// Positions as % of total width (narrative order, not dates)
 const events = [
   // COSMOS TRACK
-  { track:'t-cosmos', pct:5, color:'#4a9a7a', label:'Chaos emerges', title:'Chaos', text:'The formless void from which all creation arises. Not a god, but a condition — the yawning gap before differentiation.', link:'stories/chaos.html', linkText:'Read: Chaos and the First Void' },
-  { track:'t-cosmos', pct:12, color:'#4a9a7a', label:'Earth & Sky separate', title:'Gaia and Uranus', text:'Gaia, the Earth, arises from Chaos. She produces Uranus, the Sky, from herself alone. Sky presses down upon Earth.', link:'stories/chaos.html', linkText:'Read: Chaos and the First Void' },
-  { track:'t-cosmos', pct:58, color:'#c9a84c', label:'Three kingdoms divided', title:'Division of the Cosmos', text:'After the Titanomachy: Zeus takes the sky, Poseidon the seas, Hades the underworld. The cosmic order is fixed.', link:'index.html#stories', linkText:'Part IV (coming soon)' },
+  { track:'t-cosmos', pct:3, color:'#4a9a7a', label:'Chaos emerges', title:'Chaos', text:'The formless void from which all creation arises. Not a god but a condition: the yawning gap before anything is distinct.', link:'stories/chaos.html', linkText:'Read: Chaos and the First Void' },
+  { track:'t-cosmos', pct:7, color:'#4a9a7a', label:'Earth & Sky separate', title:'Gaia and Uranus', text:'Gaia, the Earth, arises after Chaos and bears Uranus, the Sky, from herself alone. Sky presses down upon Earth.', link:'stories/chaos.html', linkText:'Read: Chaos and the First Void' },
+  { track:'t-cosmos', pct:34, color:'#c9a84c', label:'Three kingdoms divided', title:'The Drawing of Lots', text:'After the Titanomachy the three brothers draw lots: Zeus the sky, Poseidon the sea, Hades the misty dark. Earth and Olympus are held in common.', link:'stories/three-kingdoms.html', linkText:'Read: The Three Kingdoms' },
+  { track:'t-cosmos', pct:38, color:'#b04040', label:'Typhon defeated', title:'The Last Challenge', text:'Gaia bears Typhon, the hundred-headed storm monster. Zeus burns him with the thunderbolt and buries him under the earth.', link:'stories/three-kingdoms.html', linkText:'Read: The Three Kingdoms' },
+  { track:'t-cosmos', pct:50, color:'#c9a84c', label:'Delphi won', title:'Apollo takes Delphi', text:'Apollo kills the dragon guarding the oracle of Earth, and the most famous oracle in Greece becomes his.', link:'stories/apollo-python.html', linkText:'Read: Apollo and the Python' },
 
   // PRIMORDIALS TRACK
-  { track:'t-primordials', pct:7, color:'#4a9a7a', label:'Nyx & Erebus', title:'Night and Darkness', text:'Among the first emanations from Chaos. From their union come Aether (bright air) and Hemera (Day) — the first opposites.', link:'characters/nyx.html', linkText:'Read: Nyx' },
-  { track:'t-primordials', pct:10, color:'#4a9a7a', label:'Gaia creates Uranus', title:'Gaia bears the Sky', text:'Gaia produces Uranus from herself alone, so that he might cover her entirely and provide a home for the gods to come.', link:'characters/gaia.html', linkText:'Read: Gaia' },
-  { track:'t-primordials', pct:18, color:'#b04040', label:'Uranus imprisons children', title:'The First Suppression', text:'Uranus shoves the Cyclopes and Hecatoncheires back into Gaia. The earth is in pain. Gaia begins to conspire.', link:'stories/titans.html', linkText:'Read: The Age of the Titans' },
-  { track:'t-primordials', pct:28, color:'#b04040', label:'Uranus castrated', title:'The Fall of Uranus', text:'Cronus ambushes his father with the adamantine sickle made by Gaia. Uranus is driven from his position, leaving only a prophecy behind.', link:'stories/titans.html', linkText:'Read: The Age of the Titans' },
+  { track:'t-primordials', pct:4, color:'#4a9a7a', label:'Nyx & Erebus', title:'Night and Darkness', text:'Among the first beings born of Chaos. From their union come Aether (the bright upper air) and Hemera (Day): light born from darkness.', link:'characters/nyx.html', linkText:'Read: Nyx' },
+  { track:'t-primordials', pct:6, color:'#4a9a7a', label:'Gaia creates Uranus', title:'Gaia bears the Sky', text:'Gaia produces Uranus from herself alone, equal to herself, to cover her on every side and be a home for the gods.', link:'characters/gaia.html', linkText:'Read: Gaia' },
+  { track:'t-primordials', pct:10, color:'#b04040', label:'Uranus imprisons children', title:'The First Suppression', text:'Uranus thrusts his children back into the depths of Gaia as they are born. The earth groans. Gaia forges a sickle.', link:'stories/titans.html', linkText:'Read: The Age of the Titans' },
+  { track:'t-primordials', pct:15, color:'#b04040', label:'Uranus castrated', title:'The Fall of Uranus', text:'Cronus ambushes his father with the adamantine sickle made by Gaia. Uranus withdraws, leaving a prophecy behind.', link:'stories/titans.html', linkText:'Read: The Age of the Titans' },
 
   // TITANS TRACK
-  { track:'t-titans', pct:22, color:'#c9a84c', label:'Golden Age of Cronus', title:'The Golden Age', text:'Cronus rules over an era of peace and abundance for mankind. Meanwhile he swallows each child born to him and Rhea.', link:'stories/titans.html', linkText:'Read: The Age of the Titans' },
-  { track:'t-titans', pct:35, color:'#b04040', label:'Cronus swallows five', title:'Cronus devours his children', text:'Hestia, Demeter, Hera, Hades, and Poseidon are swallowed at birth. Rhea endures in silence — until the sixth child.', link:'stories/titans.html', linkText:'Read: The Age of the Titans' },
-  { track:'t-titans', pct:42, color:'#4a9a7a', label:'Rhea deceives Cronus', title:'The Stone in Swaddling', text:'Rhea gives birth to Zeus in secret in Crete. She presents Cronus with a wrapped stone. He swallows it without looking.', link:'stories/titans.html', linkText:'Read: The Age of the Titans' },
-  { track:'t-titans', pct:70, color:'#b04040', label:'Titans imprisoned', title:'Titans cast into Tartarus', text:'Defeated in the Titanomachy, the Titans are cast into Tartarus and guarded by the Hecatoncheires. Atlas is condemned separately.', link:'stories/titanomachy.html', linkText:'Read: The Titanomachy' },
+  { track:'t-titans', pct:12, color:'#c9a84c', label:'Golden Age of Cronus', title:'The Golden Age', text:'Cronus rules, and the golden race of mortals lives like gods without toil. Meanwhile he swallows each child born to him and Rhea.', link:'stories/five-ages.html', linkText:'Read: The Five Ages' },
+  { track:'t-titans', pct:19, color:'#b04040', label:'Cronus swallows five', title:'Cronus devours his children', text:'Hestia, Demeter, Hera, Hades and Poseidon are swallowed at birth. Rhea endures, until the sixth child.', link:'stories/titans.html', linkText:'Read: The Age of the Titans' },
+  { track:'t-titans', pct:23, color:'#4a9a7a', label:'Rhea deceives Cronus', title:'The Stone in Swaddling', text:'Rhea gives birth to Zeus in secret in Crete and hands Cronus a stone wrapped in swaddling clothes. He swallows it without looking.', link:'stories/titans.html', linkText:'Read: The Age of the Titans' },
+  { track:'t-titans', pct:33, color:'#b04040', label:'Titans imprisoned', title:'Titans cast into Tartarus', text:'Defeated in the Titanomachy, the Titans are cast into Tartarus and guarded by the Hundred-Handers. Atlas is condemned to hold up the sky.', link:'stories/titanomachy.html', linkText:'Read: The Titanomachy' },
 
   // CONFLICT TRACK
-  { track:'t-conflict', pct:48, color:'#b04040', label:'Titanomachy begins', title:'The War Begins', text:'Zeus frees the Cyclopes and Hecatoncheires from Tartarus. The Olympians take Mount Olympus; the Titans hold Mount Othrys.', link:'stories/titanomachy.html', linkText:'Read: The Titanomachy' },
-  { track:'t-conflict', pct:62, color:'#b04040', label:'Titans routed', title:'The Titanomachy Ends', text:'Ten years of war. The Hecatoncheires hurl three hundred boulders simultaneously. The Titans break. Zeus casts them into Tartarus.', link:'stories/titanomachy.html', linkText:'Read: The Titanomachy' },
+  { track:'t-conflict', pct:26, color:'#b04040', label:'Titanomachy begins', title:'The War Begins', text:'The Olympians hold Mount Olympus; the Titans hold Mount Othrys. Zeus later frees the Cyclopes and Hundred-Handers on Gaia\'s advice.', link:'stories/titanomachy.html', linkText:'Read: The Titanomachy' },
+  { track:'t-conflict', pct:32, color:'#b04040', label:'Titans routed', title:'The Titanomachy Ends', text:'Ten years of war. The Hundred-Handers hurl three hundred boulders at once. The Titans break, and Zeus casts them into Tartarus.', link:'stories/titanomachy.html', linkText:'Read: The Titanomachy' },
+  { track:'t-conflict', pct:37, color:'#b04040', label:'War with the Giants', title:'The Gigantomachy', text:'Gaia sends her sons the Giants against Olympus. The gods win with the help of the mortal Heracles.', link:'characters/gaia.html', linkText:'Read: Gaia' },
+  { track:'t-conflict', pct:73, color:'#7a4a8a', label:'Pentheus resists Dionysus', title:'The God Refused', text:'The king of Thebes denies the new god and is torn apart by the maenads, his own mother among them.', link:'stories/dionysus-arrival.html', linkText:'Read: The Arrival of Dionysus' },
 
   // OLYMPIANS TRACK
-  { track:'t-olympians', pct:44, color:'#c9a84c', label:'Zeus freed & grows up', title:'Zeus in Crete', text:'Raised in secret on Mount Ida by Cretan nymphs. Reaches adulthood while his siblings are imprisoned in Cronus\'s stomach.', link:'stories/titans.html', linkText:'Read: The Age of the Titans' },
-  { track:'t-olympians', pct:48, color:'#c9a84c', label:'Olympians freed', title:'The Siblings Emerge', text:'Zeus gives Cronus an emetic. One by one: the stone, then Poseidon, Hades, Hera, Demeter, Hestia emerge — fully grown and furious.', link:'stories/titans.html', linkText:'Read: The Age of the Titans' },
-  { track:'t-olympians', pct:65, color:'#c9a84c', label:'Olympus established', title:'The Twelve Olympians', text:'The gods take Mount Olympus as their home. Zeus rules as king; the twelve Olympians divide domains of the cosmos between them.', link:'index.html#stories', linkText:'Part IV (coming soon)' },
-  { track:'t-olympians', pct:80, color:'#c9a84c', label:'Prometheus punished', title:'The Price of Fire', text:'Prometheus steals fire and gives it to mankind. Zeus chains him to a rock in the Caucasus, where an eagle eats his liver daily.', link:'characters/prometheus.html', linkText:'Read: Prometheus' },
+  { track:'t-olympians', pct:16, color:'#d98a9a', label:'Aphrodite rises from the foam', title:'The Birth of Aphrodite', text:'From the severed flesh of Uranus, carried on the sea, a goddess grows in the foam and steps ashore on Cyprus.', link:'stories/birth-of-aphrodite.html', linkText:'Read: The Birth of Aphrodite' },
+  { track:'t-olympians', pct:24, color:'#c9a84c', label:'Zeus grows up in Crete', title:'Zeus in Crete', text:'Raised in secret in a Cretan cave while his siblings are imprisoned in Cronus\'s stomach.', link:'stories/titans.html', linkText:'Read: The Age of the Titans' },
+  { track:'t-olympians', pct:26, color:'#c9a84c', label:'Olympians freed', title:'The Siblings Emerge', text:'Cronus is made to vomit them up: first the stone, then Poseidon, Hades, Hera, Demeter and Hestia, fully grown.', link:'stories/titans.html', linkText:'Read: The Age of the Titans' },
+  { track:'t-olympians', pct:36, color:'#c9a84c', label:'Zeus acclaimed king', title:'Olympus established', text:'The gods urge Zeus to be their king, and he distributes their honours. He builds his order by marriage: Metis, Themis, Mnemosyne, Leto, Hera.', link:'stories/three-kingdoms.html', linkText:'Read: The Three Kingdoms' },
+  { track:'t-olympians', pct:41, color:'#8a9a6a', label:'Athena born from Zeus\'s head', title:'The Birth of Athena', text:'Zeus swallows the pregnant Metis to escape a prophecy. Their daughter springs fully armed from his head.', link:'stories/birth-of-athena.html', linkText:'Read: The Birth of Athena' },
+  { track:'t-olympians', pct:47, color:'#c9a84c', label:'Apollo and Artemis born', title:'Leto on Delos', text:'Leto, pursued by Hera\'s jealousy, finds refuge on the floating island of Delos and bears the divine twins.', link:'characters/apollo.html', linkText:'Read: Apollo' },
+  { track:'t-olympians', pct:54, color:'#8a9a6a', label:'Contest for Athens', title:'Olive against Sea', text:'Poseidon brings up a salt spring on the Acropolis; Athena plants the first olive. The city is hers.', link:'stories/contest-for-athens.html', linkText:'Read: The Contest for Athens' },
+  { track:'t-olympians', pct:58, color:'#8a3a4a', label:'Persephone taken below', title:'The Descent of Persephone', text:'Hades carries off Persephone; Demeter stops the harvest until a third of the year is agreed. The Mysteries of Eleusis begin.', link:'stories/persephone-descent.html', linkText:'Read: The Descent of Persephone' },
+  { track:'t-olympians', pct:63, color:'#d98e32', label:'Hermes steals the cattle', title:'The Infant Thief', text:'On the day of his birth Hermes invents the lyre and steals Apollo\'s cattle, and talks his way into Olympus.', link:'characters/hermes.html', linkText:'Read: Hermes' },
+  { track:'t-olympians', pct:68, color:'#7a4a8a', label:'Dionysus born twice', title:'The Twice-Born God', text:'Semele is burned by Zeus\'s true form; Zeus carries the unborn child in his thigh. Hera\'s hatred drives the young god across the world.', link:'stories/dionysus-arrival.html', linkText:'Read: The Arrival of Dionysus' },
+  { track:'t-olympians', pct:78, color:'#7a4a8a', label:'Dionysus and Ariadne', title:'The God on Naxos', text:'Dionysus finds Ariadne abandoned by Theseus on Naxos and makes her his immortal wife.', link:'stories/dionysus-arrival.html', linkText:'Read: The Arrival of Dionysus' },
+
+  // LOVES OF ZEUS TRACK
+  { track:'t-loves', pct:44, color:'#c9a84c', label:'Io', title:'Io', text:'Hera\'s priestess, turned into a cow, guarded by hundred-eyed Argus, rescued by Hermes, driven by a gadfly to Egypt.', link:'stories/zeus-io.html', linkText:'Read: Io' },
+  { track:'t-loves', pct:52, color:'#c9a84c', label:'Europa', title:'Europa', text:'Carried across the sea from Phoenicia to Crete on the back of a white bull. Mother of Minos.', link:'stories/zeus-europa.html', linkText:'Read: Europa' },
+  { track:'t-loves', pct:57, color:'#c9a84c', label:'Callisto', title:'Callisto', text:'The huntress of Artemis, deceived by Zeus in the goddess\'s shape, turned into a bear and set among the stars.', link:'stories/zeus-callisto.html', linkText:'Read: Callisto' },
+  { track:'t-loves', pct:64, color:'#c9a84c', label:'Ganymede', title:'Ganymede', text:'The Trojan prince carried up to Olympus to pour the gods\' nectar, and given immortality.', link:'stories/zeus-ganymede.html', linkText:'Read: Ganymede' },
+  { track:'t-loves', pct:71, color:'#c9a84c', label:'Semele', title:'Semele', text:'The Theban princess who asked to see Zeus as he truly is, and was burned. Mother of Dionysus.', link:'stories/dionysus-arrival.html', linkText:'Read: The Arrival of Dionysus' },
+  { track:'t-loves', pct:84, color:'#c9a84c', label:'Danaë', title:'Danaë', text:'Locked in a bronze chamber, visited by a shower of gold, cast out to sea in a chest with the infant Perseus.', link:'stories/zeus-danae.html', linkText:'Read: Danaë' },
 
   // MANKIND TRACK
-  { track:'t-mankind', pct:66, color:'#cc7744', label:'Prometheus shapes mankind', title:'The Clay Figures', text:'In some accounts, Prometheus shapes the first humans from river clay and breathes life into them.', link:'characters/prometheus.html', linkText:'Read: Prometheus' },
-  { track:'t-mankind', pct:72, color:'#cc7744', label:'Fire given to humans', title:'The Theft of Fire', text:'Prometheus steals fire from Olympus in a hollow fennel stalk. Mankind gains fire — and Zeus gains a reason for rage.', link:'characters/prometheus.html', linkText:'Read: Prometheus' },
-  { track:'t-mankind', pct:78, color:'#cc7744', label:'Five Ages of Man', title:'Gold, Silver, Bronze, Heroes, Iron', text:'Hesiod describes five successive races of humanity, each more corrupted than the last. We live in the Iron Age — the worst.', link:'index.html#stories', linkText:'Part VI (coming soon)' },
+  { track:'t-mankind', pct:39, color:'#cc7744', label:'Prometheus shapes mankind', title:'The Clay Figures', text:'In later accounts Prometheus moulds the first humans from earth and water, and gives them an upright face to look at the stars.', link:'stories/prometheus-mankind.html', linkText:'Read: Prometheus and the Making of Mankind' },
+  { track:'t-mankind', pct:43, color:'#cc7744', label:'Fire stolen', title:'The Theft of Fire', text:'After the trick at Mecone, Zeus withholds fire. Prometheus steals it back in a hollow fennel stalk, and is chained to the rock.', link:'stories/prometheus-mankind.html', linkText:'Read: Prometheus and the Making of Mankind' },
+  { track:'t-mankind', pct:46.5, color:'#cc7744', label:'Pandora\'s jar', title:'The Beautiful Evil', text:'The gods make the first woman and send her to Epimetheus. She opens the great jar, and only Hope remains inside.', link:'stories/prometheus-mankind.html', linkText:'Read: Prometheus and the Making of Mankind' },
+  { track:'t-mankind', pct:50.5, color:'#b04040', label:'Lycaon and the flood', title:'The Wolf King', text:'Lycaon serves human flesh to the disguised Zeus and becomes a wolf. Zeus floods the world; Deucalion and Pyrrha survive and remake humankind from stones.', link:'stories/zeus-punishments.html', linkText:'Read: The Punishments of Zeus' },
+  { track:'t-mankind', pct:55, color:'#cc7744', label:'Five Ages of Man', title:'Gold, Silver, Bronze, Heroes, Iron', text:'Hesiod\'s five races of humanity, each worse than the last except the heroes. We live in the age of iron.', link:'stories/five-ages.html', linkText:'Read: The Five Ages' },
+  { track:'t-mankind', pct:60, color:'#cc7744', label:'Eleusis founded', title:'The Mysteries', text:'Demeter teaches her rites to the kings of Eleusis: the Mysteries that promised initiates a better lot after death.', link:'stories/persephone-descent.html', linkText:'Read: The Descent of Persephone' },
+  { track:'t-mankind', pct:75, color:'#b04040', label:'Punishments of Zeus', title:'Ixion, Tantalus, Salmoneus', text:'The men who betrayed the gods\' hospitality or imitated their power, and the punishments that fit their crimes.', link:'stories/zeus-punishments.html', linkText:'Read: The Punishments of Zeus' },
 ];
 
 // BARS (duration)
 const bars = [
-  { track:'t-titans', pct1:22, pct2:43, color:'rgba(201,168,76,0.18)', label:'Cronus rules', border:'rgba(201,168,76,0.3)' },
-  { track:'t-conflict', pct1:48, pct2:62, color:'rgba(176,64,64,0.25)', label:'Titanomachy (10 years)', border:'rgba(176,64,64,0.4)' },
-  { track:'t-olympians', pct1:65, pct2:100, color:'rgba(201,168,76,0.12)', label:'Olympian Age', border:'rgba(201,168,76,0.25)' },
-  { track:'t-cosmos', pct1:0, pct2:12, color:'rgba(74,154,122,0.12)', label:'Primordial emergence', border:'rgba(74,154,122,0.25)' },
+  { track:'t-titans', pct1:12, pct2:24, color:'rgba(201,168,76,0.18)', label:'Cronus rules', border:'rgba(201,168,76,0.3)' },
+  { track:'t-conflict', pct1:26, pct2:32, color:'rgba(176,64,64,0.25)', label:'Titanomachy (10 years)', border:'rgba(176,64,64,0.4)' },
+  { track:'t-olympians', pct1:36, pct2:100, color:'rgba(201,168,76,0.12)', label:'Olympian Age', border:'rgba(201,168,76,0.25)' },
+  { track:'t-cosmos', pct1:0, pct2:7, color:'rgba(74,154,122,0.12)', label:'Primordial emergence', border:'rgba(74,154,122,0.25)' },
+  { track:'t-loves', pct1:42, pct2:90, color:'rgba(201,168,76,0.10)', label:'The Loves of Zeus', border:'rgba(201,168,76,0.22)' },
+  { track:'t-mankind', pct1:85, pct2:100, color:'rgba(204,119,68,0.15)', label:'Age of Heroes', border:'rgba(204,119,68,0.3)' },
 ];
 
 function pctToPx(pct) { return (pct / 100) * TOTAL_W; }
