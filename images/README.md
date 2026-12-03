@@ -65,6 +65,8 @@ resized to max 1600px wide, compressed as JPEG quality 80, kebab-case filenames.
 
 - [x] prometheus-atlas-laconian-kylix-arkesilas-painter-vatican.jpg (characters/prometheus.html; photo Daderot, public domain)
 - [x] rubens-snyders-prometheus-bound-philadelphia.jpg (characters/prometheus.html)
+- [x] gaia-erichthonios-athena-stamnos-hermonax-munich.jpg (characters/gaia.html; photo ArchaiOptix, CC BY-SA 4.0)
+- [x] gaia-pleads-athena-pergamon-altar-berlin.jpg (characters/gaia.html; photo Gryffindor, public domain)
 
 ## Still wanted
 
