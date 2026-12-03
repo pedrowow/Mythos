@@ -100,6 +100,9 @@ resized to max 1600px wide, compressed as JPEG quality 80, kebab-case filenames.
 - [x] correggio-abduction-of-ganymede-vienna.jpg (stories/loves-of-zeus.html)
 - [x] rubens-mercury-and-argus-prado.jpg (stories/zeus-io.html)
 - [x] hermes-slays-argus-vase-drawing-roscher.jpg (stories/zeus-io.html)
+- [x] titian-rape-of-europa-gardner.jpg (stories/zeus-europa.html)
+- [x] europa-bull-metope-selinunte-palermo.jpg (stories/zeus-europa.html)
+- [x] rembrandt-abduction-of-europa-getty.jpg (stories/zeus-europa.html)
 
 ## Still wanted
 
