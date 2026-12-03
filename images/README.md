@@ -103,6 +103,9 @@ resized to max 1600px wide, compressed as JPEG quality 80, kebab-case filenames.
 - [x] titian-rape-of-europa-gardner.jpg (stories/zeus-europa.html)
 - [x] europa-bull-metope-selinunte-palermo.jpg (stories/zeus-europa.html)
 - [x] rembrandt-abduction-of-europa-getty.jpg (stories/zeus-europa.html)
+- [x] titian-danae-prado.jpg (stories/zeus-danae.html)
+- [x] danae-golden-rain-krater-triptolemos-painter.jpg (stories/zeus-danae.html)
+- [x] klimt-danae-1907.jpg (stories/zeus-danae.html)
 
 ## Still wanted
 
