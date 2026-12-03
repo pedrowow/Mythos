@@ -941,3 +941,65 @@ footer p {
   overflow-x: auto;
   padding-bottom: 2rem;
 }
+
+/* ARCHETYPE INDEX */
+.archetype-intro {
+  max-width: 720px;
+  color: var(--text-muted);
+  line-height: 1.75;
+  margin-bottom: 2.5rem;
+}
+.archetype-intro p { margin-bottom: 1rem; }
+.archetype-group { margin-bottom: 3rem; }
+.archetype-group h2 {
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 500;
+  font-size: 1.6rem;
+  color: var(--text-strong);
+  margin-bottom: 0.4rem;
+}
+.archetype-group-intro {
+  max-width: 720px;
+  color: var(--text-muted);
+  line-height: 1.7;
+  margin-bottom: 1.25rem;
+}
+.archetype-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1rem;
+}
+.archetype-card {
+  display: block;
+  padding: 1.1rem 1.25rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  text-decoration: none;
+  color: var(--text);
+  transition: border-color 0.2s, background 0.2s;
+}
+.archetype-card:hover { border-color: var(--border-hover); background: var(--bg-card); }
+.archetype-card .char-name { display: flex; align-items: center; gap: 0.6rem; margin-bottom: 0.2rem; }
+.archetype-pattern {
+  display: block;
+  font-family: 'Cormorant Garamond', serif;
+  font-style: italic;
+  color: var(--gold);
+  margin-bottom: 0.6rem;
+}
+.archetype-line { font-size: 0.9rem; line-height: 1.55; color: var(--text-muted); margin: 0.25rem 0 0; }
+.archetype-line strong { color: var(--text); font-weight: 600; }
+
+/* Browse links (home hero, characters index) */
+.browse-links {
+  font-size: 0.95rem;
+  color: var(--text-muted);
+  text-align: center;
+  margin-top: 1rem;
+}
+.browse-links a {
+  color: var(--gold);
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+}
+.browse-links a:hover { border-bottom-color: var(--gold); }
