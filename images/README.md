@@ -95,6 +95,9 @@ resized to max 1600px wide, compressed as JPEG quality 80, kebab-case filenames.
 - [x] death-of-pentheus-lekanis-louvre-g445.jpg (stories/dionysus-arrival.html)
 - [x] pentheus-maenads-fresco-house-of-vettii.jpg (stories/dionysus-arrival.html)
 - [x] tyrrhenian-pirates-dolphins-hydria-micali-painter.jpg (stories/dionysus-arrival.html)
+- [x] rubens-jupiter-and-callisto-kassel.jpg (stories/loves-of-zeus.html)
+- [x] correggio-jupiter-and-io-vienna.jpg (stories/loves-of-zeus.html)
+- [x] correggio-abduction-of-ganymede-vienna.jpg (stories/loves-of-zeus.html)
 
 ## Still wanted
 
