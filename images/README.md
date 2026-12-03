@@ -91,6 +91,10 @@ resized to max 1600px wide, compressed as JPEG quality 80, kebab-case filenames.
 - [x] houasse-dispute-minerva-neptune-1689.jpg (stories/contest-for-athens.html)
 - [x] carrey-parthenon-west-pediment-1674.jpg (stories/contest-for-athens.html)
 - [x] erechtheion-sacred-olive-tree-acropolis.jpg (stories/contest-for-athens.html)
+- [x] titian-bacchus-and-ariadne-1523.jpg (stories/dionysus-arrival.html)
+- [x] death-of-pentheus-lekanis-louvre-g445.jpg (stories/dionysus-arrival.html)
+- [x] pentheus-maenads-fresco-house-of-vettii.jpg (stories/dionysus-arrival.html)
+- [x] tyrrhenian-pirates-dolphins-hydria-micali-painter.jpg (stories/dionysus-arrival.html)
 
 ## Still wanted
 
