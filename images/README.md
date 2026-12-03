@@ -106,6 +106,8 @@ resized to max 1600px wide, compressed as JPEG quality 80, kebab-case filenames.
 - [x] titian-danae-prado.jpg (stories/zeus-danae.html)
 - [x] danae-golden-rain-krater-triptolemos-painter.jpg (stories/zeus-danae.html)
 - [x] klimt-danae-1907.jpg (stories/zeus-danae.html)
+- [x] titian-diana-and-callisto-london.jpg (stories/zeus-callisto.html)
+- [x] hevelius-ursa-major-1690.jpg (stories/zeus-callisto.html)
 
 ## Still wanted
 
