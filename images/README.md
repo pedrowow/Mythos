@@ -48,6 +48,10 @@ resized to max 1600px wide, compressed as JPEG quality 80, kebab-case filenames.
 - [x] bernini-rape-of-proserpina-borghese.jpg (stories/persephone-descent.html; photo Alvesgaspar, CC BY-SA 4.0, credited in caption)
 - [x] evelyn-de-morgan-demeter-mourning-persephone-1906.jpg (stories/persephone-descent.html)
 
+- [x] arnold-bocklin-pan-in-the-reeds-1858.jpg (characters/pan.html)
+- [x] aphrodite-pan-eros-delos-athens.jpg (characters/pan.html; photo George E. Koronaios, CC0)
+- [x] rubens-pan-and-syrinx-1617-kassel.jpg (characters/pan.html)
+
 ## Still wanted
 
 Nothing. Every image referenced on the site is present as of 2026-07-15.
