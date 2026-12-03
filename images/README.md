@@ -79,6 +79,9 @@ resized to max 1600px wide, compressed as JPEG quality 80, kebab-case filenames.
 - [x] rubens-deucalion-and-pyrrha-1636.jpg (stories/prometheus-mankind.html)
 - [x] cranach-golden-age-1530-oslo.jpg (stories/five-ages.html)
 - [x] cranach-close-of-the-silver-age-london.jpg (stories/five-ages.html)
+- [x] cabanel-birth-of-venus-1863.jpg (stories/birth-of-aphrodite.html)
+- [x] ludovisi-throne-birth-of-aphrodite-altemps.jpg (stories/birth-of-aphrodite.html)
+- [x] botticelli-birth-of-venus-uffizi.jpg (stories/birth-of-aphrodite.html)
 
 ## Still wanted
 
