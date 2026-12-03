@@ -52,6 +52,11 @@ resized to max 1600px wide, compressed as JPEG quality 80, kebab-case filenames.
 - [x] aphrodite-pan-eros-delos-athens.jpg (characters/pan.html; photo George E. Koronaios, CC0)
 - [x] rubens-pan-and-syrinx-1617-kassel.jpg (characters/pan.html)
 
+- [x] eros-flying-lekythos-berlin-painter-vatican.jpg (characters/eros.html; photo Daderot, public domain)
+- [x] caravaggio-amor-vincit-omnia-1602-berlin.jpg (characters/eros.html)
+- [x] canova-psyche-revived-by-cupids-kiss-louvre.jpg (characters/eros.html; photo CC0)
+- [x] sleeping-eros-bronze-metropolitan-museum.jpg (characters/eros.html; Met open access, CC0)
+
 ## Still wanted
 
 Nothing. Every image referenced on the site is present as of 2026-07-15.
