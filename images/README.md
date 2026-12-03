@@ -63,6 +63,9 @@ resized to max 1600px wide, compressed as JPEG quality 80, kebab-case filenames.
 - [x] gustave-moreau-hesiod-and-the-muse-1870.jpg (characters/muses.html)
 - [x] muse-on-helicon-lekythos-achilles-painter-munich.jpg (characters/muses.html; photo public domain)
 
+- [x] prometheus-atlas-laconian-kylix-arkesilas-painter-vatican.jpg (characters/prometheus.html; photo Daderot, public domain)
+- [x] rubens-snyders-prometheus-bound-philadelphia.jpg (characters/prometheus.html)
+
 ## Still wanted
 
 Nothing. Every image referenced on the site is present as of 2026-07-15.
