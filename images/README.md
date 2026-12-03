@@ -85,6 +85,9 @@ resized to max 1600px wide, compressed as JPEG quality 80, kebab-case filenames.
 - [x] houasse-birth-of-minerva-1688.jpg (stories/birth-of-athena.html)
 - [x] birth-of-athena-amphora-louvre-f32.jpg (stories/birth-of-athena.html)
 - [x] birth-of-athena-tripod-pyxis-kerameikos.jpg (stories/birth-of-athena.html)
+- [x] turner-apollo-and-python-1811.jpg (stories/apollo-python.html)
+- [x] aegeus-themis-delphi-kylix-kodros-painter-berlin.jpg (stories/apollo-python.html)
+- [x] temple-of-apollo-delphi.jpg (stories/apollo-python.html)
 
 ## Still wanted
 
