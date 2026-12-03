@@ -19,6 +19,9 @@ js/theme.js           light/dark toggle, persisted in localStorage
 js/progress.js        reading progress bar on story pages
 js/search.js          search logic for search.html
 tools/build-search-index.py   regenerates search-index.json (dev aid)
+tools/check-site.py           offline link, image and markup check
+tools/fetch-image.py          Wikimedia Commons search and download helper
+HANDOVER.md           current state and next steps, for a fresh session
 
 characters/           26 pages: 23 full dossiers, plus short pages for
                       Chaos, Rhea and Uranus
