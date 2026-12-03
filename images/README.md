@@ -110,6 +110,8 @@ resized to max 1600px wide, compressed as JPEG quality 80, kebab-case filenames.
 - [x] hevelius-ursa-major-1690.jpg (stories/zeus-callisto.html)
 - [x] zeus-ganymede-terracotta-olympia.jpg (stories/zeus-ganymede.html)
 - [x] rubens-rape-of-ganymede-prado.jpg (stories/zeus-ganymede.html)
+- [x] ribera-ixion-1632-prado.jpg (stories/zeus-punishments.html)
+- [x] jupiter-turns-lycaon-into-wolf-engraving.jpg (stories/zeus-punishments.html)
 
 ## Still wanted
 
