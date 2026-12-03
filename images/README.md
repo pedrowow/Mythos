@@ -73,6 +73,10 @@ resized to max 1600px wide, compressed as JPEG quality 80, kebab-case filenames.
 - [x] giulio-romano-fall-of-the-giants-palazzo-te.jpg (stories/three-kingdoms.html)
 - [x] caravaggio-jupiter-neptune-pluto-casino-ludovisi.jpg (stories/three-kingdoms.html)
 - [x] zeus-typhon-chalcidian-hydria-munich.jpg (stories/three-kingdoms.html)
+- [x] piero-di-cosimo-myth-of-prometheus.jpg (stories/prometheus-mankind.html)
+- [x] heinrich-fuger-prometheus-brings-fire.jpg (stories/prometheus-mankind.html)
+- [x] waterhouse-pandora-1896.jpg (stories/prometheus-mankind.html)
+- [x] rubens-deucalion-and-pyrrha-1636.jpg (stories/prometheus-mankind.html)
 
 ## Still wanted
 
