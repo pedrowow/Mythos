@@ -67,6 +67,7 @@ resized to max 1600px wide, compressed as JPEG quality 80, kebab-case filenames.
 - [x] rubens-snyders-prometheus-bound-philadelphia.jpg (characters/prometheus.html)
 - [x] gaia-erichthonios-athena-stamnos-hermonax-munich.jpg (characters/gaia.html; photo ArchaiOptix, CC BY-SA 4.0)
 - [x] gaia-pleads-athena-pergamon-altar-berlin.jpg (characters/gaia.html; photo Gryffindor, public domain)
+- [x] rhea-stone-cronus-pelike-met.jpg (characters/cronus.html; Metropolitan Museum, CC0)
 
 ## Still wanted
 
