@@ -40,6 +40,10 @@ resized to max 1600px wide, compressed as JPEG quality 80, kebab-case filenames.
 - [x] persephone-hades-kylix-codrus-painter-british-museum.jpg (characters/persephone.html; photo Marie-Lan Nguyen, CC BY 2.5, credited in caption)
 - [x] persephone-hades-pinax-locri-reggio-calabria.jpg (characters/persephone.html; photo Fabien Bièvre-Perrin, CC BY-SA 4.0, credited in caption)
 
+- [x] hades-persephone-amphora-oinokles-painter-louvre.jpg (characters/hades.html)
+- [x] agostino-carracci-pluto-1592-modena.jpg (characters/hades.html; photo Sailko, CC BY-SA 4.0, credited in caption)
+- [x] pluto-serapis-persephone-isis-cerberus-heraklion.jpg (characters/hades.html; photo Jebulon, CC0)
+
 ## Still wanted
 
 Nothing. Every image referenced on the site is present as of 2026-07-15.
